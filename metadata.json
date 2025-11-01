@@ -1,0 +1,6 @@
+
+{
+  "name": "Antakshari AI",
+  "description": "A web-based musical game where you compete against an AI in a game of Antakshari. Test your knowledge of Hindi film songs by singing or typing the next song based on the last letter of the previous one. The app features a built-in timer, score tracking, and an AI opponent with its own song database.",
+  "requestFramePermissions": []
+}
